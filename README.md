@@ -1,4 +1,4 @@
-# midi-router (OscBus)
+# midi-maestro (OscBus)
 
 OSC-first mapping studio and control router for a MODEP-centric hardware rig.
 
@@ -34,8 +34,8 @@ Stock MODEP TouchOSC on UDP `12101` is MIDI-over-UDP (`touchosc2midi`) — not t
 ## Clone & run
 
 ```bash
-git clone https://github.com/patchworquill/midi-router.git
-cd midi-router
+git clone https://github.com/patchworquill/midi-maestro.git
+cd midi-maestro
 npm install
 npm run dev
 ```

@@ -1,0 +1,12 @@
+[submodule "softstep_editor"]
+	path = softstep_editor
+	url = https://github.com/Muse-Kinetics/softstep_editor.git
+[submodule "devices/mft"]
+	path = devices/mft
+	url = https://github.com/DJ-TechTools/Midi_Fighter_Twister_Open_Source.git
+[submodule "devices/launchpad"]
+	path = devices/launchpad
+	url = https://github.com/anthonyhfm/launchpad-core-firmware.git
+[submodule "devices/korg"]
+	path = devices/korg
+	url = https://github.com/patchworquill/korg-kontrol-config.git

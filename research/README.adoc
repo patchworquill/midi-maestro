@@ -1,0 +1,5 @@
+= Research index
+
+KORG Kontrol Editor format notes live in the submodule:
+
+* link:../devices/korg/research/nanokey-studio-kontrol-editor-format.adoc[`devices/korg/research/nanokey-studio-kontrol-editor-format.adoc`]

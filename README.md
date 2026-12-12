@@ -42,6 +42,22 @@ npm run dev
 
 Open [http://127.0.0.1:4317](http://127.0.0.1:4317).
 
+
+## Device toolkits (submodules)
+
+| Path | Upstream |
+| --- | --- |
+| `devices/korg` | [korg-kontrol-config](https://github.com/patchworquill/korg-kontrol-config) — plain-text Kontrol Editor codecs |
+| `devices/mft` | Midi Fighter Twister open firmware |
+| `devices/launchpad` | Launchpad core firmware |
+| `softstep_editor` | SoftStep editor (open source) |
+
+```bash
+git submodule update --init --recursive
+cd devices/korg && python3 -m pip install -e ".[dev]"
+korg-kontrol summary fixtures/nanokey_studio/2026-08-30-first-try.nanokey_st_set
+```
+
 ## Spreadsheet source
 
 https://docs.google.com/spreadsheets/d/15oa2qz3b5g23gR8GaYYjJM07TAn60jnWSdz0V5KDjGI/edit?usp=drivesdk
